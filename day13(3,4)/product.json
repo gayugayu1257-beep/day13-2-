@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "name": "Smartphone",
+        "price": 450,
+        "category": "Electronics",
+        "description": "A high-performance smartphone with great camera."
+    },
+    {
+        "id": 2,
+        "name": "Laptop",
+        "price": 900,
+        "category": "Computers",
+        "description": "Lightweight laptop for work and gaming."
+    },
+    {
+        "id": 3,
+        "name": "Headphones",
+        "price": 120,
+        "category": "Accessories",
+        "description": "Noise-cancelling wireless headphones."
+    },
+    {
+        "id": 4,
+        "name": "Smartwatch",
+        "price": 300,
+        "category": "Wearables",
+        "description": "Track your fitness and notifications easily."
+    },
+    {
+        "id": 5,
+        "name": "Tablet",
+        "price": 350,
+        "category": "Electronics",
+        "description": "Portable tablet for study and entertainment."
+    }
+]

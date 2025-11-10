@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Inception",
+    "year": "2010",
+    "plot": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea.",
+    "poster": "https://m.media-amazon.com/images/I/51v5ZpFyaFL._AC_.jpg"
+  },
+  {
+    "title": "Interstellar",
+    "year": "2014",
+    "plot": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+    "poster": "https://m.media-amazon.com/images/I/71n58C1k8vL._AC_SY679_.jpg"
+  },
+  {
+    "title": "The Dark Knight",
+    "year": "2008",
+    "plot": "Batman must accept one of the greatest psychological and physical tests when the Joker wreaks havoc on Gotham.",
+    "poster": "https://m.media-amazon.com/images/I/51k0qa6zY-L._AC_.jpg"
+  },
+  {
+    "title": "Avatar",
+    "year": "2009",
+    "plot": "A paraplegic Marine dispatched to Pandora becomes torn between following orders and protecting his new world.",
+    "poster": "https://m.media-amazon.com/images/I/41vuBCLbT-L._AC_.jpg"
+  }
+]

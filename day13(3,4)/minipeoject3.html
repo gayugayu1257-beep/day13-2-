@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Commerce Product Catalog</title>
+  <link rel="stylesheet" href="styleminipro3.css">
+</head>
+<body>
+  <h1>🛍️ E-Commerce Product Catalog</h1>
+
+  <div class="controls">
+    <label for="priceFilter">Filter (below $):</label>
+    <input type="number" id="priceFilter" placeholder="Enter price">
+
+    <label for="sortSelect">Sort by:</label>
+    <select id="sortSelect">
+      <option value="">-- Select --</option>
+      <option value="low">Price: Low → High</option>
+      <option value="high">Price: High → Low</option>
+    </select>
+  </div>
+
+  <div id="productList" class="product-grid"></div>
+
+  <div id="productDetails" class="product-details hidden">
+    <h2 id="detailName"></h2>
+    <p id="detailCategory"></p>
+    <p id="detailPrice"></p>
+    <p id="detailDesc"></p>
+    <button id="closeBtn">Close</button>
+  </div>
+
+  <script src="minipro3.js"></script>
+</body>
+</html>
